@@ -123,3 +123,4 @@ Yes. The Sync menu includes swing and dotted or triplet divisions, allowing groo
 FabFilter and Timeless are trademarks of FabFilter Software Instruments. Windows is a trademark of Microsoft Corporation. This page describes plugin behavior for the Windows release; features and menus are subject to change by the vendor.
 
 <!-- m:bdee566630 -->
+
